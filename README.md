@@ -1,16 +1,27 @@
-## Hi there 👋
+<div dir="rtl">
 
-<!--
-**lorvpn/LorVPN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# LorVPN
 
-Here are some ideas to get you started:
+به صفحه رسمی LorVPN خوش آمدید.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LorVPN برای دسترسی ساده و امن به اینترنت طراحی شده است. در این صفحه می‌توانید آخرین نسخه‌های برنامه را دانلود کنید و از تازه‌ترین اطلاعیه‌ها و راهنماها باخبر شوید.
+
+## دانلود
+
+- **اندروید:** فایل نصب اندروید از بخش [Releases](https://github.com/lorvpn/LorVPN/releases) قابل دانلود است.
+- **ویندوز:** فایل نصب ویندوز از بخش [Releases](https://github.com/lorvpn/LorVPN/releases) قابل دانلود است.
+- **آیفون:** نسخه آیفون به‌زودی منتشر می‌شود.
+
+## راهنمای دانلود و نصب
+
+- گام ۱: وارد بخش [Releases](https://github.com/lorvpn/LorVPN/releases) شوید.
+- گام ۲: آخرین نسخه منتشرشده را انتخاب کنید.
+- گام ۳: فایل متناسب با دستگاه خود، اندروید یا ویندوز، را دانلود کنید.
+- گام ۴: فایل دانلودشده را نصب و برنامه را اجرا کنید.
+
+## ارتباط با ما
+
+- اینستاگرام: [lor.ai.studio](https://www.instagram.com/lor.ai.studio/)
+- تلگرام: [Ali_aslemarz](https://t.me/Ali_aslemarz)
+
+</div>
